@@ -51,38 +51,7 @@ This view shows how the stand and its connectors fit onto the base plate.
 
 ![Base Plate and Stand Assembly](https://cdn.hackclub.com/01a1507e-5ed0-7275-9d03-0a512f005af5/image.png)
 
-## Main Parts
 
-- Main upper body
-- Main lower body
-- Base plate
-- Six arms and arm connectors
-- Motor mounting parts
-- Landing stand and connectors
-- Camera mount (in progress)
-- Supply container (planned)
-
-## Design Goals
-
-- Keep the drone light and strong.
-- Make the parts easy to fit together.
-- Keep the arms separate from the main body.
-- Use screws and connectors to join parts.
-- Make the parts easier to print and replace.
-
-## Progress
-
-- Main upper and lower body: complete
-- Base plate: complete
-- Arms and arm connectors: designed
-- Landing stand: complete
-- Camera mount: in progress
-- Supply container: planned
-- Final drone assembly: in progress
-
-## Project Scope
-
-This repository is for the physical CAD design only. It does not contain the flight controller or electronics design.
 
 ## Authors
 
